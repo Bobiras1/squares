@@ -1,0 +1,9 @@
+# squares.alex
+set numbers = [1, 2, 3, 4, 5]
+set squares = []
+
+for n in numbers:
+    squares.append(n * n)
+
+print "numbers:", numbers
+print "squares:", squares
